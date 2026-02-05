@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+canvas {
+  background: #FFD981; 
+  border: 2px solid black;
+}
